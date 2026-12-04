@@ -50,7 +50,7 @@
 | [📡 Wireless Security](https://github.com/Kim-San04/Wireless-Hacking-Concepts-Methods-Security) | WPA2/WPA3 · Aircrack-ng · Contre-mesures | Académique |
 | [🔐 Gouvernance PSSI](https://github.com/Kim-San04/Gouvernance-PSSI-ISO27001) | ISO 27001 · IAM · Classification actifs | Académique |
 | [🔍 Audit SI PME](https://github.com/Kim-San04/Audit-SI-Risques-PME) | EBIOS · Cartographie SI · Remédiation | Académique |
-| [☁️ Cloud IaC Azure](https://github.com/Kim-San04/TP_Cloud_Computing_M1_CSC) | Terraform · Azure · NSG | Académique |
+| [☁️ Cloud IaC Azure](https://github.com/Kim-San04/Azure-Cloud) | Terraform · Azure · NSG | Académique |
 | [📊 Monitoring Réseau](https://github.com/Kim-San04/Etude-Mise-en-Oeuvre-Monitoring-Reseau) | Zabbix · Grafana · Supervision | Académique |
 | [🔍 CTI Dashboard](https://github.com/Kim-San04/threat-intel-dashboard) | VirusTotal + AbuseIPDB + Shodan · Score de risque · Export PDF/JSON · Docker · [Live Demo](https://threat-intel-dashboard-ot64.onrender.com) | Personnel |
 | [🤖 AI Security Automation](https://github.com/Kim-San04/AI-Security-Automation) | Orchestration IA · SOC · Python | Personnel |
