@@ -43,6 +43,7 @@
 
 | Repo | Description | Type |
 |------|-------------|------|
+| [🛰️ Veille IA agentique & MCP](https://github.com/Kim-San04/Veille-Techno) | Veille automatisée FR/EN · Risques des agents de codage IA · Python · GitLab CI · Rapport + décision | Académique |
 | [🛡️ Blue Team — Opération NetCore](https://github.com/Kim-San04/Projet-Blue-team) | Infrastructure Zero-Trust, VPN IPsec, Honeypots, Cisco ASA | Académique |
 | [⚔️ Pentest Black Box](https://github.com/Kim-San04/AppSec-Pentest-Lab-Black_Box) | OWASP Top 10 · XSS · Black Box Testing | Académique |
 | [💉 Blind SQL Injection](https://github.com/Kim-San04/Blind-SQL-Injection-Analysis) | Analyse Boolean/Time-based SQLi | Académique |
