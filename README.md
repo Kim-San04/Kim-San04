@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00f2ff&height=200&section=header&text=Hakim%20SAWADOGO&fontSize=40&fontColor=00f2ff&animation=twinkling&fontAlignY=35&desc=Alternant%20Cybersécurité%20|%20Purple%20Team&descAlignY=55&descSize=16)
+![Header](.github/assets/header.svg)
 
 ### 🟣 Mastère Cybersécurité — Efrei Bordeaux | Sécurité Offensive & Défensive
 
@@ -72,6 +72,6 @@
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00f2ff,100:0d1117&height=80&section=footer)
+![Footer](.github/assets/footer.svg)
 
 </div>
